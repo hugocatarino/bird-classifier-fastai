@@ -1,0 +1,11 @@
+# Dataset
+train_data/
+test_data/
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
